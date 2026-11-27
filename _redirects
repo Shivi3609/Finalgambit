@@ -1,0 +1,2 @@
+/api/rooms https://chessroom-local-play.effortlessguild3.chatgpt.site/api/rooms 200
+/api/rooms/* https://chessroom-local-play.effortlessguild3.chatgpt.site/api/rooms/:splat 200
